@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/Ecommerce.API/Ecommerce.API.csproj" Id="7c8a607d-5c08-4c60-a379-8edb19fc7a4d" />
+  <Project Path="src/Ecommerce.Application/Ecommerce.Application.csproj" Id="b97e8749-f06b-4a41-9b8b-5b21fc0dc1e1" />
+  <Project Path="src/Ecommerce.Domain/Ecommerce.Domain.csproj" Id="fa572ed0-52db-4684-97ba-1e35ac13e451" />
+  <Project Path="src/Ecommerce.Infrastructure/Ecommerce.Infrastructure.csproj" Id="c26ef1c3-7c0b-4318-8fcf-500106755d6b" />
+</Solution>
